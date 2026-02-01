@@ -23,6 +23,7 @@ Next.js wallet dashboard with USDC deposit/withdraw, profit & loss tracking, and
 
 
 ## Env
+```env
 NEXT_PUBLIC_RPC_URL
 NEXT_PUBLIC_CHAIN_ID
 NEXT_PUBLIC_USDC_CONTRACT
